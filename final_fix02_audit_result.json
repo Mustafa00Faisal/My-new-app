@@ -1,0 +1,20 @@
+{
+  "passed": 72,
+  "total": 72,
+  "changed_functions": [
+    "exportCurrentTransactionPDF",
+    "exportFinancialReport",
+    "openTxDetails",
+    "triggerPDF"
+  ],
+  "hashes": {
+    "index.html": "48ccdbb4a476b9637a7b214faee089144f8652a44f0e330e72604fe2eccbb989",
+    "app.js": "15843d8ba41b5f578bfee262fb6635d2b27a8a28f96fd0fd4b2951e65f9d5ad6",
+    "productivity.js": "61e9c5ba7871fb3ad49e791624dd1e42fe0b3d7e4ad660de6ca3d1da1ba9fb2a",
+    "ui-foundation.css": "3307320ad59830299d5bd524ed2e869c89472500c8df4eba05d8a9988aa9b0ed",
+    "productivity.css": "f9e0a86cc3eea4dc67c91da4b09a0c119c6143e3b003af97f908773d9fe97ef2",
+    "ui-rebuild.css": "1090347c9dc89fd677d50dc5357c5b9eb607b975bfd1077dab3468277ff12638",
+    "service-worker.js": "19ed9d718ba59cda598e47c6126245570e1dc7d0379213ecf3629b421753a295",
+    "manifest.webmanifest": "30eb3ebca0e75d7a34cbbcddad9d7b6c173256b2c80d431b06f2b977cdee7458"
+  }
+}

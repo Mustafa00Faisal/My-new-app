@@ -1,0 +1,14 @@
+{
+  "passed": 86,
+  "total": 86,
+  "hashes": {
+    "index.html": "f449b97ec24ae7133b2a9bc0cc2e9776435508e65b5dab4149d65b03f9faeb47",
+    "app.js": "497a299703e6a5d4568ac5d89dfc1f75bbfe65147811b0c79bed0bc757972fc2",
+    "productivity.js": "61e9c5ba7871fb3ad49e791624dd1e42fe0b3d7e4ad660de6ca3d1da1ba9fb2a",
+    "ui-foundation.css": "3307320ad59830299d5bd524ed2e869c89472500c8df4eba05d8a9988aa9b0ed",
+    "productivity.css": "f9e0a86cc3eea4dc67c91da4b09a0c119c6143e3b003af97f908773d9fe97ef2",
+    "ui-rebuild.css": "d13153d3bb344e0b2c850ae0633491d224e040ecacd8e5533f848ad3901f20bb",
+    "service-worker.js": "141a29fabc27bf787ff8144dbf8e8a5f4c3b2fb2b68df77a1e00f675b8234b2b",
+    "manifest.webmanifest": "30eb3ebca0e75d7a34cbbcddad9d7b6c173256b2c80d431b06f2b977cdee7458"
+  }
+}

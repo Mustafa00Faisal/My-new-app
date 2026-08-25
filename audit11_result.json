@@ -1,0 +1,31 @@
+{
+  "pass": 94,
+  "total": 94,
+  "ids": 288,
+  "dom_refs": 187,
+  "handlers": 194,
+  "app_raw_changed": [
+    "closeModal",
+    "openCustomSelect",
+    "openModal",
+    "renderAccounting",
+    "renderArchive",
+    "renderSettingsEntities",
+    "renderTxList",
+    "renderTxStations",
+    "renderVault",
+    "switchTab"
+  ],
+  "app_semantic_changed": [],
+  "runtime_css_before": 247658,
+  "runtime_css_after": 196397,
+  "hashes": {
+    "index.html": "eb538112c28f5e974865877ec0b66016028a271087a64b74a06d082e224883f0",
+    "app.js": "1761e4c2504edc21406ae5eaa42d7f8f13e727d8d43b3bc403b7702b323bcfa9",
+    "ui-foundation.css": "4fd5d58674cbf76b1b5fabbdb383585b627338d59dba612c3ab57693f8d8f7a0",
+    "ui-rebuild.css": "f1701eb4f45df5f5228a64010fad47beeb73106dfacdecba9518ba3ecda3f453",
+    "productivity.css": "f9e0a86cc3eea4dc67c91da4b09a0c119c6143e3b003af97f908773d9fe97ef2",
+    "productivity.js": "ab528c0b8cd7e3b580efb754fc57dcfd51f775cb138785da01f5d1c92c5283f4",
+    "service-worker.js": "e36f7cc05a466675736b8f2b22945c02812f7aebab28b31bb9ef89b28902c111"
+  }
+}
